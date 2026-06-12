@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .gallery-grid {
+        display: grid;
+        gap: 10px;
+
+        /* --- YOUR CODE HERE --- */
+        /* 1. Create a 4-column grid with equal-width columns. */
+        /* 2. Set all auto-generated rows to be 100px tall. (grid-auto-rows: 100px;) */
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-auto-rows: 100px;
+      }
+
+      .photo {
+        background: #ccc;
+        text-align: center;
+        font-size: 30px;
+      }
+
+      /* --- YOUR CODE HERE --- */
+
+      .photo-1 {
+        background: goldenrod;
+        /* 1. Make this item span 2 columns. */
+        /* 2. Make this item span 2 rows. */
+        grid-column: span 2;
+        grid-row: span 2;
+      }
+
+      .photo-3 {
+        background: rebeccapurple;
+        color: white;
+        /* 1. Make this item span 2 rows. */
+        grid-row: span 2;
+      }
+
+      .photo-4 {
+        background: teal;
+        color: white;
+        /* 1. Make this item span 2 columns. */
+        grid-column: span 2;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="gallery-grid">
+      <div class="photo photo-1">1</div>
+      <div class="photo photo-2">2</div>
+      <div class="photo photo-3">3</div>
+      <div class="photo photo-4">4</div>
+      <div class="photo photo-5">5</div>
+      <div class="photo photo-6">6</div>
+    </div>
+  </body>
+</html>

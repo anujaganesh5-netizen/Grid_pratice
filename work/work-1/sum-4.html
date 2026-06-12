@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .product-page {
+  display: grid;
+  gap: 20px;
+  /* --- YOUR CODE HERE --- */
+  /* 1. Create 2 equal-width columns. */
+  grid-template-columns: 1fr 1fr;
+}
+
+.product-gallery {
+  display: grid;
+  gap: 10px;
+  /* --- YOUR CODE HERE --- */
+  /* 1. Create 2 equal-width columns for the thumbnails. */
+  grid-template-columns: 1fr 1fr;
+}
+
+.main-image {
+  background: #eee;
+  height: 300px;
+  /* --- YOUR CODE HERE --- */
+  /* 1. Make this main image span both columns of its *parent* grid. */
+  grid-column: 1 / -1;
+}
+
+/* --- No more code needed! --- */
+/* The rest just works because of Grid. */
+.thumb { 
+    background: #ccc; 
+    height: 100px;
+   
+ }
+.product-details { background: #f9f9f9; }
+
+
+
+    </style>
+</head>
+<body>
+    <div class="product-page">
+  <div class="product-gallery">
+    <div class="main-image">Product-Gallery</div>
+    <div class="thumb">Thumb 1</div>
+    <div class="thumb">Thumb 2</div>
+  </div>
+  <div class="product-details">Main-Image</div>
+</div>
+
+
+
+</body>
+</html>

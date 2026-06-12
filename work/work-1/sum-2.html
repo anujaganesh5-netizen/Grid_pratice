@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .page-layout {
+        display: grid;
+        height: 100vh; /* Make it tall */
+        gap: 10px;
+
+        /* --- YOUR CODE HERE --- */
+        /* 1. Define 2 columns: a 200px sidebar and a 1fr content area. */
+        grid-template-columns: 200px 1fr;
+
+        /* 2. Define 3 rows: a 60px header, a 1fr content area, and a 60px footer. */
+        grid-template-rows: 60px 1fr 60px;
+      }
+
+      /* --- YOUR CODE HERE --- */
+      /* Now, place each item using grid-column and grid-row */
+
+      .page-header {
+        background: tomato;
+        /* 1. Make this span from column line 1 to the end (-1). */
+        grid-column: 1/-1;
+      }
+
+      .page-sidebar {
+        background: skyblue;
+        /* 1. This should be in column 1. */
+        /* 2. Make this span from row line 2 to row line 3. */
+        grid-column-start: 1;
+        grid-row: 2/4;
+      }
+
+      .page-content {
+        background: #eee;
+        grid-column-start: 2;
+        grid-row-start: 2;
+        /* 1. This should be in column 2. */
+        /* 2. This should be in row 2. */
+      }
+
+      .page-footer {
+        background: tomato;
+        /* 1. Make this span from column line 1 to the end (-1). */
+        /* 2. This should be in row 3. */
+        grid-column: 1/-1;
+        grid-row-start: 3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-layout">
+      <header class="page-header">Header</header>
+      <aside class="page-sidebar">Sidebar</aside>
+      <main class="page-content">Main Content</main>
+      <footer class="page-footer">Footer</footer>
+    </div>
+  </body>
+</html>

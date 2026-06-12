@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .calendar {
+        display: grid;
+        gap: 5px;
+
+        /* --- YOUR CODE HERE --- */
+        /* 1. Instead of writing '1fr 1fr 1fr 1fr 1fr 1fr 1fr', */
+        /* use the 'repeat()' function to make 7 equal columns. */
+        /* Hint: repeat(7, 1fr) */
+        grid-template-columns: repeat(7, 1fr);
+      }
+
+      .calendar > div {
+        background-color: #f0f0f0;
+        text-align: center;
+        padding: 10px;
+      }
+
+      .event {
+        background-color: blue;
+        color: white;
+        grid-column: 2/5;
+        grid-row-start: 2;
+
+        /* --- YOUR CODE HERE --- */
+        /* 1. Make this event start on column line 2 (Tuesday). */
+        /* 2. Make it span 3 columns (Tue, Wed, Thu). */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="calendar">
+      <div>Mon</div>
+      <div>Tue</div>
+      <div>Wed</div>
+      <div>Thu</div>
+      <div>Fri</div>
+      <div>Sat</div>
+      <div>Sun</div>
+      <div class="event">My 3-Day Event</div>
+    </div>
+  </body>
+</html>

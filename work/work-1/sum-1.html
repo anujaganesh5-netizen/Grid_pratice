@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .blog-grid {
+        display: grid;
+        gap: 15px;
+
+        /* --- YOUR CODE HERE --- */
+        /* 1. Create a 3-column grid with equal-width columns. */
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+
+      .post {
+        background: #eee;
+        border: 1px solid #ccc;
+        padding: 20px;
+        text-align: center;
+      }
+
+      .featured {
+        background: #333;
+        color: white;
+
+        /* --- YOUR CODE HERE --- */
+        /* 1. Make this item start at the first column line. */
+        /* 2. Make it end at the VERY LAST column line. */
+        /* (Remember the -1 trick!) */
+        grid-column: 1/-1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="blog-grid">
+      <article class="post featured">Featured Post</article>
+      <article class="post">Post 1</article>
+      <article class="post">Post 2</article>
+      <article class="post">Post 3</article>
+      <article class="post">Post 4</article>
+      <article class="post">Post 5</article>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: grid;
+        border: 3px solid #333;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 100px 100px 100px 100px 100px;
+        gap: 2px;
+      }
+      .item {
+        background-color: lightgrey;
+        color: white;
+        font-size: 24px;
+        padding: 20px;
+        display: grid;
+        text-align: center;
+        place-items: center;
+        color: black;
+        border-radius: 10px;
+      }
+      .item-1 {
+        background-color: tomato;
+        grid-column: 1/3;
+        grid-row: 1/3;
+      }
+      .item-2 {
+        background-color: green;
+      }
+      .item-3 {
+        background-color: dodgerblue;
+        grid-column: 4/6;
+      }
+      .item-4 {
+        background-color: purple;
+        grid-column-start: 6;
+        grid-row: 1/3;
+      }
+      .item-5 {
+        background-color: goldenrod;
+      }
+      .item-6 {
+        background-color: black;
+        grid-column: 4/6;
+      }
+      .item-7 {
+        background-color: gray;
+        grid-column: 1/4;
+      }
+      .item-8 {
+        background-color: aquamarine;
+        grid-row: 3/5;
+        grid-column-start: 4;
+      }
+      .item-9 {
+        background-color: red;
+      }
+      .item-10 {
+        background-color: black;
+      }
+      .item-11 {
+        background-color: aquamarine;
+        grid-column: 1/3;
+        grid-row: span 5;
+      }
+      .item-12 {
+        background-color: purple;
+      }
+      .item-13 {
+        background-color: black;
+      }
+      .item-14 {
+        background-color: black;
+      }
+      .item-15 {
+        background-color: gray;
+        grid-column: 3/6;
+      }
+      .item-16 {
+        background-color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="item item-1">1</div>
+      <div class="item item-2">2</div>
+      <div class="item item-3">3</div>
+      <div class="item item-4">4</div>
+      <div class="item item-5">5</div>
+      <div class="item item-6">6</div>
+      <div class="item item-7">7</div>
+      <div class="item item-8">8</div>
+      <div class="item item-9">9</div>
+      <div class="item item-10">10</div>
+      <div class="item item-11">11</div>
+      <div class="item item-12">12</div>
+      <div class="item item-13">13</div>
+      <div class="item item-14">14</div>
+      <div class="item item-15">15</div>
+      <div class="item item-16">16</div>
+    </div>
+  </body>
+</html>
